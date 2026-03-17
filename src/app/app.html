@@ -1,0 +1,97 @@
+<!-- <div class="max-w-xl mx-auto mt-10 space-y-6">
+  <form [formGroup]="form" class="flex gap-3">
+    <input
+      type="text"
+      formControlName="name"
+      placeholder="Ism"
+      class="border rounded-lg px-3 py-2 w-full focus:outline-none focus:ring-2 focus:ring-blue-400"
+    />
+
+    <input
+      type="text"
+      formControlName="surname"
+      placeholder="Familiya"
+      class="border rounded-lg px-3 py-2 w-full focus:outline-none focus:ring-2 focus:ring-blue-400"
+    />
+
+    <input
+      type="date"
+      formControlName="date"
+      placeholder="date"
+      class="border rounded-lg px-3 py-2 w-full focus:outline-none focus:ring-2 focus:ring-blue-400"
+    />
+    <button
+      type="button"
+      (click)="addUser()"
+      class="bg-blue-500 text-white px-5 py-2 rounded-lg hover:bg-blue-600 transition"
+    >
+      Qo'shish
+    </button>
+  </form>
+
+  <table class="w-full border border-gray-200 rounded-lg overflow-hidden">
+    <thead class="bg-gray-100">
+      <tr>
+        <th class="text-left px-4 py-2">Ism</th>
+        <th class="text-left px-4 py-2">Familiya</th>
+        <th class="text-left px-4 py-2">date</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      @for (item of users; track $index) {
+        <tr class="border-t hover:bg-gray-50">
+          <td class="px-4 py-2">{{ item.name }}</td>
+          <td class="px-4 py-2">{{ item.surname }}</td>
+          <td class="px-4 py-2">{{ item.date }}</td>
+        </tr>
+      }
+    </tbody>
+  </table>
+</div> -->
+
+<table>
+  <thead>
+    <tr>
+      <th class="px-10 py-5">mashina modeli</th>
+      <th class="px-10 py-5">mashina rangi</th>
+      <th class="px-10 py-5">narxi</th>
+    </tr>
+  </thead>
+  <tbody>
+    @for (car of cars; track $index) {
+      <tr>
+        <td class="px-10 py-5">{{ car.model }}</td>
+        <td class="px-10 py-5">{{ car.name }}</td>
+        <td class="px-10 py-5">{{ car.price }}</td>
+      </tr>
+    }
+  </tbody>
+</table>
+<form action="" [formGroup]="form" class="flex gap-3 mt-5">
+  <input
+    type="text "
+    formControlName="model"
+    class="border border-red-600 py-3 px-4 rounded-lg"
+    placeholder="modeli"
+  />
+  <input
+    type="text "
+    formControlName="name"
+    class="border border-red-600 py-3 px-4 rounded-lg"
+    placeholder="rangi"
+  />
+  <input
+    type="text "
+    formControlName="price"
+    class="border border-red-600 py-3 px-4 rounded-lg"
+    placeholder="narxi"
+  />
+  <button
+    type="button"
+    (click)="addCar()"
+    class="bg-blue-500 text-white px-5 py-2 rounded-lg hover:bg-blue-600 transition"
+  >
+    Qo'shish
+  </button>
+</form>

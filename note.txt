@@ -1,0 +1,3 @@
+npx @angular/cli@21 new loyiha-nomi
+cd loyiha-nomi
+npx ng serve
